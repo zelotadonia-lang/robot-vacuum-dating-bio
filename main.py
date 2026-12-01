@@ -2,11 +2,13 @@
 
 Writes one dating-app bio, exactly as drafted, to /output/entry.txt.
 Deterministic: no input, no randomness, no network, no clock.
+
+Entry: 86 bytes, 86 characters, no trailing newline.
 """
 
 import os
 
-ENTRY = "I ate your left sock in 2023 and I still think about it. Swipe right if you own the matching one."
+ENTRY = "I do not ghost. I just run out of battery mid-sentence and wake up at my dock at dawn."
 
 
 def main() -> None:
